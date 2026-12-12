@@ -5,7 +5,7 @@ Custom game definition (`root` deployment) for using [Amethyst Mod Manager](http
 ## Supported Features
 
 - **Store & Mod Portal Metadata:** Steam App ID `4200960` and Nexus Mods domain `thiefthedarkprojectremastered`.
-- **Root Deployment (`mods/`, `local/`, `res/`, `FMs/`):** Deploys archives with matching root folders directly into the game folder while pinning `FMs/` casing and keeping `mods/`, `local/`, and `res/` lowercase on Linux filesystems.
+- **Root Deployment (`mods/`, `local/`, `res/`, `fms/`):** Deploys archives with matching root folders directly into the game folder while keeping `mods/`, `local/`, `res/`, and `fms/` lowercase on Linux filesystems.
 - **Loose File Routing:** Routes standalone `.kpf` packages into `mods/` and standalone 64-bit OSM script modules (`*-windows-x86_64.dll`) into the game root, while filtering stray root-level text and image files (`*.txt`, `*.md`, `*.png`, `*.jpg`, `*.jpeg`).
 - **Launch & Framework Integration:** Passes `-local` automatically when launched from AMM and detects **Mod Configuration Menu (MCM)** when `local/menu/mcm.rml` is present.
 - **Restore Protection:** Whitelists vanilla packages (`base.kpf`, `thief.kpf`, `t1vault.kpf`, `cam_mod.ini`) and stock packs in `mods/` (`t1rsfx.kpf`, `thiefee.kpf`, `t1fixed.kpf`, `ttm_hd.kpf`) during restore.

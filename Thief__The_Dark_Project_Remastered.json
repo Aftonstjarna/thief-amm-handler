@@ -29,9 +29,7 @@
   "restore_before_deploy": true,
   "normalize_folder_case": true,
   "filemap_casing": "lower",
-  "filemap_casing_pins": {
-    "fms": "FMs"
-  },
+  "filemap_casing_pins": {},
   "conflict_ignore_filenames": [],
   "excluded_loose_filenames": [
     "*.txt",
